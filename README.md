@@ -1,412 +1,164 @@
-# Lean Six Sigma Black Belt — Customer Order Fulfillment Reliability
+# 🚀 Lean Six Sigma Implementation & Process Improvement Evaluation
 
-## Project Overview
+\<h2 align="center">📦 Supply Chain Process Optimization\</h2>
 
-**Project:** Improving Customer Order Fulfillment Reliability Using Lean Six Sigma DMAIC
+\<p align="center">
+&#x20; \<b>Reducing Order Fulfilment Delays Through Lean Six Sigma DMAIC\</b>
+\</p>
 
-This portfolio project applies the **Lean Six Sigma DMAIC methodology** to customer order fulfillment using a synthetic FMCG-style supply-chain dataset.
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Methodology-Lean%20Six%20Sigma-16A34A?style=for-the-badge](https://img.shields.io/badge/Methodology-Lean%20Six%20Sigma-16A34A?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Framework-DMAIC-2563EB?style=for-the-badge](https://img.shields.io/badge/Framework-DMAIC-2563EB?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Project-Week%204-F59E0B?style=for-the-badge](https://img.shields.io/badge/Project-Week%204-F59E0B?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Status-Implementation%20Plan-8B5CF6?style=for-the-badge](https://img.shields.io/badge/Status-Implementation%20Plan-8B5CF6?style=for-the-badge)" />
+\</p>
 
-The project complements my existing **Supply Chain Analytics** portfolio project:
-
-- **Supply Chain Analytics:** What is happening in the supply chain?
-- **Lean Six Sigma DMAIC:** Why is fulfillment performance varying, what factors are associated with the variation, and how can the process be improved and controlled?
-
----
-
-## Business Problem
-
-Customer orders are not consistently fulfilled in full. The project establishes a measurable baseline, separates different fulfillment outcomes, investigates sources of variation, identifies factors supported by the available data, proposes process improvements, and establishes a control framework.
-
-The project does **not** claim that a specific root cause has been proven causal unless the available data supports that conclusion.
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/Aswini-ox/Lean-Six-Sigma-Implementation-Evaluation/main/assets/banner.png](https://raw.githubusercontent.com/Aswini-ox/Lean-Six-Sigma-Implementation-Evaluation/main/assets/banner.png)" width="100%" alt="Supply Chain Process Optimization Banner"/>
+\</p>
 
 ---
 
-## Primary CTQ and Y
+## 📌 Project Overview
 
-### Primary CTQ
-**Customer Order Fulfillment**
+This project develops a structured implementation and evaluation strategy to improve e-commerce order fulfilment processes using **Lean Six Sigma Green Belt principles**.
 
-### Primary Y
-**Customer Quantity Fill Rate**
+It focuses on identifying operational bottlenecks, reducing avoidable dispatch delays, improving inventory accuracy, and establishing a continuous monitoring framework.
 
-Initial operational definition:
+## 🎯 Project Objectives
 
-> Total Shipped Quantity / Total Ordered Quantity × 100
+- Reduce avoidable order processing and dispatch delays.
+- Improve warehouse and inventory management.
+- Standardize order fulfilment procedures.
+- Identify and mitigate implementation risks.
+- Establish measurable KPIs.
+- Monitor improvements through continuous evaluation.
 
-Two reporting views are retained during measurement:
+## 🔄 Lean Six Sigma DMAIC Framework
 
-- **All-order quantity fill rate:** approximately **90.30%**
-- **Non-cancelled quantity fill rate:** approximately **92.21%**
+| Phase       | Implementation Focus                                     |
+| ----------- | -------------------------------------------------------- |
+| 🔵 Define   | Identify the fulfilment problem and project objectives.  |
+| 📊 Measure  | Establish baseline performance and collect process data. |
+| 🔍 Analyze  | Identify bottlenecks and root causes.                    |
+| 🛠️ Improve | Implement process improvements and standardization.      |
+| 🟢 Control  | Monitor KPIs and sustain improvements.                   |
 
-Cancellation is retained as a separate outcome rather than silently treating it as the same phenomenon as partial fulfillment or backorders.
-
----
-
-# DMAIC Approach
-
-## 1. Define
-
-Key artifacts:
-
-- Project Charter
-- SIPOC
-- Voice of Customer / CTQ framework
-- Stakeholder framing
-- Current-state process boundary
-
-The available dataset does not contain customer interviews, surveys, complaint transcripts, or direct VOC records. Therefore, customer requirements are translated into measurable CTQs without claiming that interviews were conducted.
-
-### Process boundary
-
-Customer Order Created → Order Processing → Inventory Availability Check → Allocation → Replenishment if Required → Picking/Fulfillment → Shipment → Customer Order Fulfilled/Unfulfilled
-
----
-
-## 2. Measure
-
-The Measure phase establishes the measurement system and baseline.
-
-### Data
-
-The project uses a synthetic FMCG-style dataset containing:
-
-- Products
-- Suppliers
-- Warehouses
-- Customers
-- Inventory
-- Sales Orders
-- Purchase Orders
-
-The dataset contains approximately:
-
-- 15,000 sales orders
-- 5,000 purchase orders
-- 150 products
-- 25 suppliers
-- 5 warehouses
-- 80 customers
-
-### Baseline observations
-
-| Measure | Baseline |
-|---|---:|
-| Sales orders | ~15,000 |
-| All-order quantity fill rate | ~90.30% |
-| Non-cancelled quantity fill rate | ~92.21% |
-| Cancellation rate | ~2.08% |
-| Supplier fill rate | ~86.32% |
-
-The Measure phase also performs data-quality checks for duplicates, missing values, invalid quantities, date inconsistencies, and other structural issues.
-
----
-
-## 3. Analyze
-
-The Analyze phase separates **observed evidence, hypotheses, statistical evidence, and operational interpretation**.
-
-### Statistical findings
-
-The completed statistical tests did not establish order quantity or product category as statistically significant factors at the 0.05 significance level.
-
-- **Product category:** The chi-square test did not identify a statistically significant association with complete-fulfillment status (p = 0.6179).
-- **Order quantity:** The Mann–Whitney test did not identify a statistically significant difference in order-quantity distributions between eligible complete and incomplete orders (p = 0.3611).
-- **Warehouse:** The Minitab chi-square test did not identify a statistically significant association with complete-fulfillment status (p = 0.3786).
-- **Supplier performance:** The supplier-level Spearman correlation was very weak (ρ = 0.057), with a reported 95% confidence interval of (−0.346, 0.442). The available Minitab output does not report a p-value.
-
-Non-significant results do not prove that relationships are absent. The findings indicate that the completed tests did not establish statistically significant associations or differences.
-
-### Descriptive findings and improvement opportunities
-
-- The largest order-size band contributed the highest absolute shortage quantity (59,261 units), but its fill rate was approximately 92.57%, higher than the rates for the two smallest bands.
-- Category-level performance varies descriptively, but the category chi-square test did not establish a statistically significant association.
-- Order-size exception review and category-level monitoring may be evaluated as pilot interventions. Neither should be presented as a response to a statistically proven root cause.
-
-### Important data limitation
-
-The dataset does not provide sufficient operational detail to establish a causal inventory mechanism at the order-event level. In particular, it lacks items such as:
-
-- inventory-at-order-time snapshots
-- allocation timestamps
-- picking capacity/workload
-- standardized shortage/exception reason codes
-
-Therefore, inventory-related mechanisms remain an important **data gap / hypothesis**, not a proven root cause.
-
-### Advanced analysis
-
-The project includes:
-
-- Pareto analysis
-- Category analysis
-- Order-quantity segmentation
-- Correlation analysis
-- Hypothesis testing
-- Logistic regression as descriptive/in-sample analysis
-- Fishbone candidates
-- 5 Whys validation framework
-
-The logistic model is explicitly treated as **descriptive/in-sample evidence**, not as a validated production prediction model.
-
----
-
-## 4. Improve
-
-The Improve phase converts the supported findings into process-oriented improvement proposals.
-
-### Proposed improvements
-
-The following actions are proposed pilot interventions and data-quality improvements. They are not solutions to statistically proven root causes.
-
-1. **Order-size risk flag:** Pilot enhanced inventory and allocation review for selected high-quantity orders; validate the outcome before scaling.
-2. **Category-level monitoring:** Track category-level patterns without treating category as a proven cause or introducing unsupported category-specific rules.
-3. **Exception-based allocation review:** Pilot a defined exception pathway and evaluate its effectiveness against a baseline.
-4. **Inventory-at-order measurement:** Capture inventory position when each customer order is created to support future root-cause analysis.
-5. **Standardized shortage reason codes:** Improve the consistency and completeness of shortage and incomplete-fulfillment records.
-
-### FMEA
-
-The FMEA prioritizes risks such as:
-
-- Large customer order not being fully fulfilled
-- Category-specific shortages not being proactively identified
-- Allocation without reliable inventory-at-order visibility
-- Missing shortage reason information
-
-Supplier performance is retained as a contextual factor rather than targeted as a primary improvement cause.
-
-### Scenario analysis
-
-Projected scenarios model 5%, 10%, and 15% shortage reduction.
-
-These are explicitly **assumptions/scenarios**, not realized improvements.
-
----
-
-## 5. Control
-
-The Control phase establishes how the improved process should be monitored.
-
-### Core control KPIs
-
-- Customer Quantity Fill Rate
-- Complete Order Fulfillment Rate
-- Backorder Rate
-- Partial Fulfillment Rate
-- Shortage Quantity
-- Shortage Reason Code Completeness
-- Inventory Snapshot Completeness
-
-### Control strategy
-
-The control framework includes:
-
-- weekly KPI monitoring
-- segment-level Pareto analysis
-- order-size and category monitoring
-- exception review
-- standardized shortage coding
-- inventory snapshot completeness
-- defined reaction plans
-
-SPC guidance is included, with the explicit rule that **synthetic-baseline limits must not be presented as production control limits**.
-
----
-
-# Key Portfolio Takeaway
-
-This project demonstrates the difference between **analytics and process improvement**.
-
-### Analytics project
-
-> Describes supply-chain performance using SQL, Excel, Python and Power BI.
-
-### Lean Six Sigma project
-
-> Uses DMAIC to define a CTQ, establish a measurement system, investigate variation statistically, distinguish supported factors from hypotheses, design improvements, and establish controls.
-
-This creates a complementary portfolio narrative rather than two projects doing the same job.
-
----
-
-# Tools
-
-- **Minitab** — Lean Six Sigma statistical analysis
-- **Excel** — DMAIC artifacts, FMEA, measurement and control plans
-- **Power BI** — LSSBB control dashboard
-- **PowerPoint** — final case-study presentation
-- **Git / GitHub** — version control and portfolio presentation
-
----
-
-## Power BI LSSBB Control Dashboard
-
-The Power BI dashboard translates the DMAIC analysis into an operational monitoring and control view.
-
-### Dashboard Pages
-
-#### 01 — Control Dashboard
-Provides the overall fulfillment baseline and KPI monitoring view.
-
-Key metrics:
-- Customer Quantity Fill Rate: 90.3%
-- Complete Order Fulfillment Rate: 87.8%
-- Backorder Rate: 5.2%
-- Partial Fulfillment Rate: 6.8%
-- Eligible Shortage Quantity: 174,549 units
-
-Key visuals:
-- Weekly customer quantity fill rate
-- Fill rate by product category
-- Fill rate by order quantity band
-
-#### 02 — Diagnostic Analysis
-Focuses on identifying where fulfillment variation and shortage concentration occur.
-
-Key findings:
-- The largest order-size band contributed the highest absolute shortage quantity, but the order-quantity hypothesis test was not statistically significant.
-- Product category showed descriptive variation, but the chi-square test did not establish a statistically significant association with complete-fulfillment status.
-- Warehouse was not supported as a statistically significant discriminator in the Minitab chi-square test.
-- Supplier PO fill performance showed a very weak supplier-level rank correlation with customer fill; the available Minitab output does not report a p-value.
-- Findings are exploratory and descriptive; causality is not established by the available synthetic dataset.
-
-#### 03 — Control & Reaction
-Translates the analysis into a proposed operational control framework.
-
-Control approach:
-- Monitor weekly fulfillment KPIs
-- Review exception trends and deterioration
-- Investigate order-size/category patterns and inventory availability
-- React using defined exception-response actions
-- Standardize KPI definitions, shortage coding, and inventory snapshot completeness
-
-The dashboard uses a monitoring trend rather than claiming demonstrated SPC control limits because the available dataset is synthetic and does not contain a post-improvement production period.
-
-### Dashboard Architecture
+## 🗺️ Implementation Roadmap
 
 ```text
-DMAIC Analysis
-      ↓
-Documented KPI Definitions
-      ↓
-Power BI Control Dashboard
-      ↓
-Diagnostic Analysis
-      ↓
-Reaction Plan
-      ↓
-Control & Standardization
+Problem Identification
+        ↓
+Baseline Data Collection
+        ↓
+Root Cause Analysis
+        ↓
+Improvement Planning
+        ↓
+Pilot Implementation
+        ↓
+Performance Evaluation
+        ↓
+Standardization & Control
+        ↓
+Continuous Improvement
 ```
 
-# Repository Structure
+## 📅 Implementation Timeline
+
+| Phase                | Duration | Key Deliverable            |
+| -------------------- | -------: | -------------------------- |
+| Planning             |   Week 1 | Implementation charter     |
+| Data Collection      |   Week 2 | Baseline KPI report        |
+| Root Cause Analysis  |   Week 3 | Fishbone and FMEA          |
+| Pilot Implementation | Week 4–5 | Improvement pilot          |
+| Evaluation           |   Week 6 | Performance comparison     |
+| Control              | Week 7–8 | Control plan and dashboard |
+
+## 📊 Key Performance Indicators (KPIs)
+
+| KPI                | Measurement                              | Proposed Target        |
+| ------------------ | ---------------------------------------- | ---------------------- |
+| Late Dispatch Rate | Late dispatches / Total orders × 100     | 20% relative reduction |
+| Order Cycle Time   | Order completion time                    | Reduce by 15%          |
+| Inventory Accuracy | Accurate records / Total records × 100   | 98% or higher          |
+| Order Accuracy     | Correct orders / Total orders × 100      | 99% or higher          |
+| Return Rate        | Returned orders / Delivered orders × 100 | Reduce by 10%          |
+
+*Note: These are proposed targets, not verified project results. Actual performance will be assessed using baseline and post-implementation data.*
+
+## ⚠️ Risk Assessment & Mitigation
+
+| Potential Risk      | Impact | Mitigation Strategy          |
+| ------------------- | ------ | ---------------------------- |
+| Employee resistance | High   | Training and communication   |
+| Inaccurate data     | High   | Data validation and audits   |
+| Technology failure  | Medium | Backup and manual procedures |
+| Implementation cost | Medium | Budget monitoring            |
+| Process disruption  | High   | Pilot testing before rollout |
+
+## 📈 Evaluation Methodology
+
+The effectiveness of improvements will be evaluated using:
+
+1. **Before-and-after analysis:** Compare baseline and post-implementation KPIs.
+2. **Statistical Process Control:** Use control charts to monitor process stability.
+3. **Pareto Analysis:** Identify the most significant causes of delays.
+4. **Root Cause Analysis:** Apply Fishbone diagrams and the 5 Whys.
+5. **FMEA:** Assess and prioritize implementation risks.
+6. **Continuous Monitoring:** Review performance regularly and take corrective action.
+
+## 🛠️ Tools & Concepts
+
+- Lean Six Sigma Green Belt
+- DMAIC Methodology
+- Microsoft Excel
+- Python
+- Data Visualization
+- Pareto Analysis
+- Fishbone Diagram
+- Failure Mode and Effects Analysis (FMEA)
+- Statistical Process Control (SPC)
+
+## 📂 Repository Structure
 
 ```text
-lean-six-sigma-order-fulfillment/
+Lean-Six-Sigma-Implementation-Evaluation/
 │
-├── 01_Define/
-│   ├── 01_Define_LSSBB_Artifacts.xlsx
-│   └── README.md
-│
-├── 02_Measure/
-│   ├── 02_Measure_LSSBB_Artifacts.xlsx
-│   └── README.md
-│
-├── 03_Analyze/
-│   ├── 03_Analyze_LSSBB_Artifacts.xlsx
-│   ├── 03_Analyze_LSSBB_Advanced_Artifacts.xlsx
-│   ├── order_fulfillment_analytical_dataset.csv
-│   ├── README.md
-│   └── Minitab/
-│       ├── 01_Descriptive_Statistics/
-│       ├── 02_Chi_Square_Category_Fulfillment/
-│       ├── 03_Chi_Square_Warehouse/
-│       ├── 04_Mann_Whitney_Test/
-│       └── 05_Correlation_Analysis/
-│
-├── 04_Improve/
-│   ├── 04_Improve_LSSBB_Artifacts.xlsx
-│   └── README.md
-│
-├── 05_Control/
-│   ├── 05_Control_LSSBB_Artifacts.xlsx
-│   └── README.md
-│
-├── 06_Power_BI/
-│   ├── LSSBB_Order_Fulfillment_Control.pbix
-│   ├── README.md
-│   └── [three dashboard screenshots are stored in screenshots/]
-│
+├── README.md
 ├── data/
-│   ├── customers.csv
-│   ├── inventory.csv
-│   ├── products.csv
-│   ├── purchase_orders.csv
-│   ├── sales_orders.csv
-│   ├── suppliers.csv
-│   ├── warehouses.csv
-│   └── README.md
-│
-├── presentation/
-│   └── LSSBB_Order_Fulfillment_Black_Belt_Case_Study.pptx
-│
-├── screenshots/
-│   ├── 01_Control_Dashboard.png
-│   ├── 02_Diagnostic_Analysis.png
-│   └── 03_Control_&_Reaction.png
-│
-├── PORTFOLIO_CHECKLIST.md
-└── README.md
+├── reports/
+├── analysis/
+├── dashboards/
+├── documentation/
+└── outputs/
 ```
 
----
+*Folder contents may be expanded as implementation and evaluation work progresses.*
 
-## Data Quality Limitations
+## 🏆 Expected Outcomes
 
-The synthetic dataset has known limitations that affect interpretation:
+- Faster order fulfilment.
+- Reduced avoidable dispatch delays.
+- Improved inventory and order accuracy.
+- Better process visibility.
+- Reduced operational waste.
+- Sustainable process improvement through continuous monitoring.
 
-- **Missing delivery dates:** 1,085 sales-order records have missing delivery dates, limiting on-time delivery analysis.
-- **Missing purchase-order receipt dates:** 417 purchase-order records have missing actual receipt dates, limiting supplier delivery-performance analysis.
-- **Inventory matching:** Prior-day inventory records do not reliably match every sales order. Inventory-at-order mechanisms remain exploratory.
-- **No post-improvement production period:** Scenario impacts and weekly baseline trends do not demonstrate realized improvements or production process stability.
+## 👩‍💻 Author
 
-These limitations should be resolved or explicitly accounted for before using the findings for operational decisions.
+**Aswini R I**
 
-# Data & Ethics
+Computer Science and Engineering Student | Aspiring Software & AI Engineer
 
-This project uses **synthetic data** designed for portfolio and analytical demonstration.
-
-It must not be presented as confidential employer data or as measured operational performance from Pride Of India FMCG or another real organization.
-
-No employer-specific improvement claim is made.
+\<p>   \<a href="[https://github.com/Aswini-ox](https://github.com/Aswini-ox)">     \<img src="[https://img.shields.io/badge/GitHub-Aswini--ox-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Aswini--ox-181717?style=for-the-badge\&logo=github)" />   \</a> \</p>
 
 ---
 
-# LSSBB Methodology
+\<p align="center">
+&#x20; ⭐ \<b>Learning • Measuring • Improving • Sustaining\</b> ⭐
+\</p>
 
-The project follows the DMAIC logic:
-
-**Define → Measure → Analyze → Improve → Control**
-
-The central methodological rule is:
-
-> Do not declare a root cause or improvement result before the available evidence supports it.
-
-Where the dataset is insufficient, the project identifies the limitation and proposes the additional measurement needed for future validation.
-
----
-
-## Portfolio Status
-
-- [x] Define phase artifacts and documentation
-- [x] Measure phase artifacts and baseline analysis
-- [x] Analyze phase artifacts and statistical interpretation
-- [x] Improve phase artifacts and proposed pilot interventions
-- [x] Control phase artifacts and monitoring framework
-- [x] Power BI dashboard file and screenshots uploaded
-- [x] Case-study presentation uploaded
-- [x] Repository structure and documentation published
-- [x] Final visual verification of all Power BI pages in Power BI Desktop
-- [x] Final visual review of every presentation slide
-- [x] Final repository polish and profile links
-#   L e a n - S i x - S i g m a - I m p l e m e n t a t i o n - E v a l u a t i o n  
- 
+\<p align="center">
+&#x20; \<i>Applying Lean Six Sigma principles to build efficient and reliable processes.\</i>
+\</p>
